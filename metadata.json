@@ -1,0 +1,6 @@
+{
+  "name": "PlantDoc AI",
+  "description": "Precision botanical intelligence and AI-powered plant leaf disease detection and care guidance.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
